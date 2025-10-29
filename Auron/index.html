@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURON</title>
+    <link rel="shortcut icon" href="rlg.ico" type="image/x-icon">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #111;
+            color: #fff;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 80px;
+            background-color: #131212;
+            box-shadow: 0 2px 5px  rgba(122, 122, 122, 0.1);
+        }
+
+         h1 {
+      font-size: 3rem;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeInUp 1.2s ease forwards;
+    }
+
+    @keyframes fadeInUp {
+      0% {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+      
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo span {
+            font-weight: bold;
+            color: #755c25;
+            font-size: 17px;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+
+        nav a {
+            color: #755c25;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 15px;
+            font-weight: bolder;
+        }
+
+        nav a:hover {
+            color: #fff;
+        }
+
+        .caixa {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 90vh;
+            padding: 0 100px;
+        }
+
+        .text-content {
+            max-width: 600px;
+            transform: translateX(250px); 
+        }
+
+        .text-content h1 {
+            font-size: 4rem; /* Título maior */
+            font-weight: bold;
+            margin-bottom: 25px;
+           
+        }
+
+        .text-content p {
+            font-size: 1.5rem;
+            line-height: 1.5;
+            color: #ccc;
+            margin-bottom: 30px;
+            
+        }
+
+        button {
+            background-color: #b48b2c;
+            color: #fff;
+            border: none;
+            padding: 14px 28px;
+            font-weight: bold;
+            font-size: 1rem;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background-color: #b48b2c;
+        }
+
+        .watch-image {
+            width: 1500px; 
+            transform: translateX(150px); 
+            margin-left: 200px;
+        }
+
+        @media (max-width: 900px) {
+            .caixa {
+                flex-direction: column;
+                text-align: center;
+                padding: 50px;
+            }
+
+            .watch-image {
+                transform: none;
+                width: 300px;
+                margin-top: 40px;
+                
+            }
+
+            .text-content {
+                transform: none;
+            }
+        }
+
+ .watch-image {
+    
+      opacity: 0;
+      transform: scale(0.8);
+      animation: fadeInImage 1.5s ease forwards;
+      animation-delay: 0.5s; /* A imagem entra meio segundo depois do título */
+    }
+
+      p {
+      max-width: 600px;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeInText 1s ease forwards;
+      animation-delay: 1s; /* entra depois da imagem */
+    }
+
+ button {
+      background: #b48b2c;
+      color: #ffffff;
+      border: none;
+      padding: 12px 30px;
+      font-size: 1rem;
+      cursor: pointer;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeInButton 1s ease forwards;
+      animation-delay: 1.5s;
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      background: #ffd75e;
+    }
+
+     @keyframes fadeInButton {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeInText {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeInUp {
+      0% {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeInImage {
+      0% {
+        opacity: 0;
+        transform: scale(0.8);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="rlg.ico" width="50" alt="Logo Auron"> 
+            <span>AURON</span>
+        </div>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="coleção.html">Coleção</a>
+            <a href="contato.html">Contato</a>
+            <a href="#">••••</a>
+        </nav>
+    </header>
+
+    <div class="caixa">
+        <div class="text-content">
+            <h1>A importância de priorizar a qualidade.</h1>
+            <p>Foi projetado para aprimorar seu estilo de vida e relacionamentos de uma forma notável. Vamos nos aprofundar em seus atributos impressionantes.</p>
+            <a href="coleção.html"><button>COMPRE AGORA</button></a>
+        </div>
+
+        <img src="pulso.png" alt="Relógio de pulso Auron" class="watch-image">
+    </div>
+</body>
+</html>

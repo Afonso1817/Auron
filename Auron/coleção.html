@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURON</title>
+  <link rel="shortcut icon" href="rlg.ico" type="image/x-icon">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #1b1b1b;
+      font-family: 'Poppins', Arial, sans-serif;
+      color: #fff;
+    }
+
+   
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 80px;
+            background-color: #131212;
+            box-shadow: 0 2px 5px rgba(122, 122, 122, 0.1);
+            height: 50px;
+        }
+
+    header img {
+      width: 50px;
+    }
+   .logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo span{
+    margin-left: 10px;
+     font-weight: bold;
+            color: #755c25;
+            font-size: 17px;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+
+
+    nav a {
+      color: #755c25;
+      text-decoration: none;
+      margin-left: 25px;
+      font-weight: bolder;
+      transition: color 0.3s ease;
+      font-size: 15px;
+    }
+
+    nav a:hover {
+      color: #fff;
+    }
+
+    /* ======== GRADE DE PRODUTOS ======== */
+    main {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 50px; /* Aumentei o espaçamento entre os cards */
+      padding: 80px;
+      justify-items: center;
+    }
+
+    main div {
+      background-color: #222;
+      border-radius: 10px;
+      text-align: center;
+      padding: 25px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+      transition: transform 0.3s ease;
+      height: 400px;
+      width: 240px;
+      margin-top: 10px;
+      margin-bottom: 10px;
+
+      /* ===== ANIMAÇÃO DE ENTRADA ===== */
+      opacity: 0;
+      transform: translateY(40px);
+      animation: fadeInUp 0.8s ease forwards;
+    }
+
+    /* ======== ANIMAÇÃO ======== */
+    @keyframes fadeInUp {
+      0% {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Delay em sequência */
+    main div:nth-child(1) { animation-delay: 0.1s; }
+    main div:nth-child(2) { animation-delay: 0.2s; }
+    main div:nth-child(3) { animation-delay: 0.3s; }
+    main div:nth-child(4) { animation-delay: 0.4s; }
+    main div:nth-child(5) { animation-delay: 0.5s; }
+    main div:nth-child(6) { animation-delay: 0.6s; }
+    main div:nth-child(7) { animation-delay: 0.7s; }
+    main div:nth-child(8) { animation-delay: 0.8s; }
+    main div:nth-child(9) { animation-delay: 0.9s; }
+    main div:nth-child(10) { animation-delay: 1s; }
+    main div:nth-child(11) { animation-delay: 1.1s; }
+    main div:nth-child(12) { animation-delay: 1.2s; }
+    main div:nth-child(13) { animation-delay: 1.3s; }
+    main div:nth-child(14) { animation-delay: 1.4s; }
+
+    main div:hover {
+      transform: translateY(-10px);
+    }
+
+    /* ======== IMAGENS ======== */
+    img {
+      width: 180px;
+      height: 250px;
+      border-radius: 6px;
+      object-fit: contain;
+      transition: all 0.3s ease;
+    }
+
+    /* Brilho sutil ao passar o mouse */
+    img:hover {
+      filter: brightness(1.15);
+      transform: scale(1.03);
+    }
+
+    /* ======== TEXTOS ======== */
+    p {
+      margin: 10px 0;
+      color: #f2f2f2;
+      font-size: 1rem;
+    }
+
+    /* ======== BOTÕES ======== */
+    button {
+      background-color: #b48b2c;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+
+    button:hover {
+      background-color: #d4af37;
+      transform: scale(1.05);
+    }
+
+  </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="rlg.ico" width="50" alt="Logo Auron"> 
+            <span>AURON</span>
+        </div>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="coleção.html">Coleção</a>
+            <a href="contato.html">Contato</a>
+            <a href="#">••••</a>
+        </nav>
+    </header>
+
+  <main>
+    <div class="card1"> 
+      <img src="rl1.png" alt="Relógio dourado com pulseira de couro preta">
+      <p>AURON Exclusive VIP</p>
+      <p>R$ 410,00</p>
+      <button>COMPRAR</button>
+    </div>
+
+    <div class="card2">
+      <img src="rlg2.png" alt="Relógio preto com pulseira de couro marrom">
+      <p>AURON Chrono Elegance</p>
+      <p>R$ 680,00</p>
+      <button>COMPRAR</button>
+    </div>
+
+    <div class="card3">
+      <img src="rlg3.png" alt="Relógio dourado com pulseira de couro marrom">
+      <p>AURON Bronze Master</p>
+      <p>R$ 360,00</p>
+      <button>COMPRAR</button>
+    </div>
+
+    <div class="card4">
+      <img src="rlg4.png" alt="Relógio dourado e azul com pulseira de couro marrom">
+      <p>AURON Royal Blue</p>
+      <p>R$ 530,00</p>
+      <button>COMPRAR</button>
+    </div>
+
+    <div class="card5">
+      <img src="rlg5.png" alt="Relógio dourado e branco com pulseira de couro marrom">
+      <p>AURON Clássico Gold</p>
+      <p>R$ 320,00</p>
+      <button>COMPRAR</button>
+    </div>
+
+    <div class="card6">
+      <img src="rlg6.png" alt="Relógio preto com pulseira de couro marrom">
+      <p>AURON Black Chrono</p>
+      <p>R$ 470,00</p>
+      <button>COMPRAR</button>
+    </div>
+
+    <div class="card7">
+      <img src="rlg7.png" alt="Relógio verde e prata com pulseira preta">
+      <p>AURON Emerald Edition</p>
+      <p>R$ 450,00</p>
+      <button>COMPRAR</button>
+    </div>
+
+    <div class="card8">
+      <img src="rlg8.png" alt="Relógio prateado e preto com pulseira preta">
+      <p>AURON Silver Black</p>
+      <p>R$ 390,00</p>
+      <button>COMPRAR</button>
+    </div>
+
+    <div class="card9">
+      <img src="rlg9.png" alt="Design sofisticado com mostrador azul intenso">
+      <p>AURON Legacy Chrono</p>
+      <p>R$ 1.497,00</p>
+      <button>COMPRAR</button>
+    </div>
+
+    <div class="card10">
+      <img src="rlg10.png" alt="Visual limpo e pulseira têxtil azul marinho com detalhe vermelho">
+      <p>AURON Minimal Blue</p>
+      <p>R$ 849,00</p>
+      <button>COMPRAR</button>
+    </div>
+
+    <div class="card11">
+      <img src="rlg11.png" alt="Aro com acabamento rosé e detalhes brilhantes">
+      <p>AURON Imperial Rose</p>
+      <p>R$ 1.789,00</p>
+      <button>COMPRAR</button>
+    </div>
+
+    <div class="card12">
+      <img src="rlg12.png" alt="Mostrador preto com marcadores dourados, cronógrafo funcional e pulseira de couro marrom clássico.">
+      <p>AURON Velocity Black</p>
+      <p>R$ 1.298,00</p>
+      <button>COMPRAR</button>
+    </div>
+
+    <div class="card13">
+      <img src="rlg13.png" alt="Mostrador azul profundo e pulseira caramelo">
+      <p>AURON Monte Classic</p>
+      <p>R$ 1.099,00</p>
+      <button>COMPRAR</button>
+    </div>
+
+    <div class="card14">
+      <img src="rlg14.png" alt="Caixa dourada e pulseira marrom texturizada">
+      <p>AURON Gold Prime</p>
+      <p>R$ 1.229,00</p>
+      <button>COMPRAR</button>
+    </div>
+  </main>
+</body>
+</html>

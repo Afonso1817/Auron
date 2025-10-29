@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURON</title>
+  <link rel="shortcut icon" href="rlg.ico" type="image/x-icon">
+  <style>
+    /* ======== ESTILO GERAL ======== */
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fafafa;
+      color: #333;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 80px;
+      background-color: #ffffff;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo span {
+      font-weight: bold;
+      color: #755c25;
+      font-size: 17px;
+      font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    }
+
+    nav a {
+      color: #755c25;
+      text-decoration: none;
+      margin-left: 25px;
+      font-size: 15px;
+      font-weight: bolder;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #000;
+    }
+
+    section.container {
+      display: flex;
+      flex-direction: column;
+      gap: 120px;
+      padding: 80px 8%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* ======== SEÇÕES ======== */
+    .secao {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+      opacity: 0;
+      transform: translateX(0);
+      animation-fill-mode: forwards;
+    }
+
+    /* ======== ANIMAÇÕES ======== */
+    @keyframes slideEsquerda {
+      from {
+        transform: translateX(-80px);
+        opacity: 0;
+      }
+      to {
+        transform: translateX(0);
+        opacity: 1;
+      }
+    }
+
+    @keyframes slideDireita {
+      from {
+        transform: translateX(80px);
+        opacity: 0;
+      }
+      to {
+        transform: translateX(0);
+        opacity: 1;
+      }
+    }
+
+    /* Aplica animação */
+    .secao.esquerda {
+      animation: slideEsquerda 1s ease forwards;
+    }
+
+    .secao.direita {
+      animation: slideDireita 1s ease forwards;
+      animation-delay: 0.2s;
+    }
+
+    /* Imagens */
+    .secao img {
+      width: 340px;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .secao img:hover {
+      transform: scale(1.05);
+    }
+
+    /* Texto */
+    .texto {
+      max-width: 500px;
+    }
+
+    .texto h2 {
+      color: #6f5200;
+      font-size: 24px;
+      margin-bottom: 12px;
+    }
+
+    .texto p {
+      color: #333;
+      line-height: 1.6;
+      font-size: 16px;
+    }
+
+    /* Alternar o lado do conteúdo */
+    .direita {
+      flex-direction: row-reverse;
+    }
+
+    /* ======== RESPONSIVIDADE ======== */
+    @media (max-width: 1024px) {
+      .secao {
+        gap: 30px;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .secao {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .direita {
+        flex-direction: column;
+      }
+
+      .secao img {
+        width: 260px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="rlg.ico" width="50" alt="Logo Auron"> 
+            <span>AURON</span>
+        </div>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="coleção.html">Coleção</a>
+            <a href="contato.html">Contato</a>
+            <a href="#">••••</a>
+        </nav>
+    </header>
+
+  <section class="container">
+
+    <!-- Seção Esquerda -->
+    <div class="secao esquerda">
+      <img src="img1.jpg" alt="Relógio de couro dourado">
+      <div class="texto">
+        <h2>Mais do que Relógios, Símbolos de Excelência</h2>
+        <p>
+          Na Auron, acreditamos que o tempo é o bem mais precioso que alguém pode possuir.
+          É por isso que cada detalhe dos nossos relógios é desenvolvido com excelência,
+          unindo design sofisticado e engenharia de precisão.
+        </p>
+      </div>
+    </div>
+
+    <!-- Seção Direita -->
+    <div class="secao direita">
+      <img src="img2.jpg" alt="Relógio dourado com pulseira de couro">
+      <div class="texto">
+        <h2>O Padrão Absoluto da Relojoaria</h2>
+        <p>
+          Nosso compromisso é com a qualidade absoluta.
+          Utilizamos materiais de alto padrão, tecnologia avançada e um processo de produção rigoroso
+          para garantir durabilidade, conforto e elegância em cada peça.
+        </p>
+      </div>
+    </div>
+
+  </section>
+
+</body>
+</html>
+
